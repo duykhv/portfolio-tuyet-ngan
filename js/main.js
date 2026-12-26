@@ -3,7 +3,7 @@ var $=function(s,g){return Array.prototype.slice.call((g||document).querySelecto
 if(!tinh){
   // cac tam bai bay len tu trong bia ho so khi mo trang
   $('.tam').forEach(function(t,i){t.animate([{transform:'translate(calc(var(--x)*.55),230px) rotate(0deg)'},{transform:'translate(calc(var(--x)*1.1),calc(var(--y) - 70px)) rotate(var(--r))',offset:.65},{transform:'translate(var(--x),var(--y)) rotate(var(--r))'}],{duration:1150,delay:250+i*90,easing:'cubic-bezier(.3,.9,.4,1)',fill:'backwards'})});
-  $('.chuto span,.chuto i').forEach(function(t,i){t.style.display='inline-block';t.animate([{opacity:0,transform:i?'translateX(60px) rotate(6deg)':'translateY(40px)'},{opacity:1,transform:'none'}],{duration:700,delay:i*220,easing:nay,fill:'backwards'})});
+  $('.chuto i').forEach(function(t,i){t.style.display='inline-block';t.animate([{opacity:0,transform:'translateX(60px) rotate(4deg)'},{opacity:1,transform:'none'}],{duration:700,delay:i*220,easing:nay,fill:'backwards'})});
   var io=new IntersectionObserver(function(es){var n=0;es.forEach(function(e){if(!e.isIntersecting)return;io.unobserve(e.target);var c=e.target.className;
     if(c=='ghi')e.target.animate([{transform:'rotate(-14deg) translateY(50px)'},{transform:'rotate(-3deg)'}],{duration:700,easing:nay});
     else e.target.animate([{transform:'translateY(120px)'},{transform:'none'}],{duration:760,delay:n++*70,easing:nay,fill:'backwards'})})},{threshold:.15});
